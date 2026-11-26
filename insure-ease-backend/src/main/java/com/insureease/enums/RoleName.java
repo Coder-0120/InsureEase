@@ -1,0 +1,13 @@
+package com.insureease.enums;
+
+public enum RoleName {
+    ROLE_SUPER_ADMIN,
+    ROLE_ADMIN,
+    ROLE_AGENT,
+    ROLE_CUSTOMER,
+    ROLE_CORPORATE_CLIENT,
+    ROLE_EMPLOYEE,
+    ROLE_INSURANCE_MANAGER,
+    ROLE_CLAIMS_OFFICER,
+    ROLE_FINANCE_OFFICER
+}

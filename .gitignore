@@ -1,0 +1,25 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and generated output
+/insure-ease-frontend/node_modules/
+/insure-ease-frontend/dist/
+/insure-ease-frontend/coverage/
+/insure-ease-frontend/.vite/
+/insure-ease-frontend/npm-debug.log*
+/insure-ease-frontend/yarn-debug.log*
+/insure-ease-frontend/yarn-error.log*
+
+# Backend build output and runtime logs
+/insure-ease-backend/target/
+/insure-ease-backend/logs/
+/insure-ease-backend/*.log
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

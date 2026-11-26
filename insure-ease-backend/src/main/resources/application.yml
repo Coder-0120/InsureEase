@@ -1,0 +1,3 @@
+# Configuration moved to application.properties
+# Spring Boot loads application.properties with higher priority.
+# This file is intentionally left blank to avoid duplicate-config conflicts.

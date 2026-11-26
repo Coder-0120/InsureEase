@@ -1,0 +1,350 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'react-toastify/dist/ReactToastify.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f8fafc;
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.12);
+}
+
+.landing-page {
+  background: #f8fafc;
+}
+
+.landing-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  padding: 72px 0;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(129, 140, 248, 0.24), transparent 24%),
+    linear-gradient(135deg, #172554 0%, #312e81 58%, #1e1b4b 100%);
+}
+
+.landing-hero-glow {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.landing-hero-glow-one {
+  width: 260px;
+  height: 260px;
+  right: -80px;
+  bottom: -100px;
+  background: rgba(99, 102, 241, 0.18);
+}
+
+.landing-hero-glow-two {
+  width: 160px;
+  height: 160px;
+  left: 42%;
+  top: -90px;
+  border: 1px solid rgba(199, 210, 254, 0.12);
+}
+
+.landing-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #c7d2fe;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  margin-bottom: 18px;
+}
+
+.landing-title {
+  max-width: 760px;
+  font-size: clamp(3rem, 5.6vw, 5.3rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  font-weight: 850;
+}
+
+.landing-title-accent {
+  display: block;
+  color: #a5b4fc;
+}
+
+.landing-lead {
+  max-width: 620px;
+  font-size: 1.15rem;
+  line-height: 1.75;
+  color: #e0e7ff;
+}
+
+.landing-primary-btn,
+.landing-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 52px;
+  border-radius: 14px;
+  padding: 12px 22px;
+  font-weight: 750;
+  box-shadow: none;
+}
+
+.landing-primary-btn {
+  color: #312e81;
+  background: #fff;
+  border: 1px solid #fff;
+}
+
+.landing-primary-btn:hover,
+.landing-primary-btn:focus {
+  color: #312e81;
+  background: #eef2ff;
+  border-color: #eef2ff;
+  transform: translateY(-1px);
+}
+
+.landing-secondary-btn {
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.38);
+  color: #fff;
+}
+
+.landing-trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 28px;
+  color: #c7d2fe;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.landing-trust-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.landing-trust-row svg {
+  color: #86efac;
+}
+
+.hero-insurance-card {
+  max-width: 430px;
+  margin-left: auto;
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.11);
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.hero-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 4px 20px;
+}
+
+.hero-card-label {
+  display: block;
+  color: #c7d2fe;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.hero-card-header h3 {
+  margin: 5px 0 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.hero-shield {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #312e81;
+  background: #e0e7ff;
+}
+
+.hero-shield svg {
+  width: 25px;
+  height: 25px;
+}
+
+.hero-plan-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hero-plan-option {
+  min-height: 96px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e0e7ff;
+}
+
+.hero-plan-option svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  color: #c7d2fe;
+  margin-top: 2px;
+}
+
+.hero-plan-option span {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-plan-option b {
+  color: #fff;
+  font-size: 0.92rem;
+}
+
+.hero-plan-option small {
+  margin-top: 4px;
+  color: #c7d2fe;
+  line-height: 1.35;
+}
+
+.landing-feature-section {
+  padding: 80px 0;
+  background: #fff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.landing-section-heading {
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.landing-section-kicker {
+  color: #4f46e5;
+  font-size: 0.72rem;
+  font-weight: 850;
+  letter-spacing: 0.16em;
+}
+
+.landing-section-heading h2 {
+  margin-top: 8px;
+  color: #0f172a;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 850;
+  letter-spacing: -0.04em;
+}
+
+.landing-section-heading p {
+  color: #64748b;
+  margin: 10px 0 0;
+}
+
+.landing-feature-card {
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.landing-feature-card:hover {
+  transform: translateY(-5px);
+  border-color: #c7d2fe;
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.09);
+}
+
+.landing-feature-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  color: #4f46e5;
+  background: #eef2ff;
+  margin-bottom: 18px;
+}
+
+.landing-feature-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.landing-feature-card h6 {
+  color: #0f172a;
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.landing-feature-card p {
+  color: #64748b;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .landing-hero {
+    min-height: auto;
+  }
+
+  .hero-insurance-card {
+    max-width: 540px;
+    margin: 10px auto 0;
+  }
+}
+
+@media (max-width: 575px) {
+  .landing-hero {
+    padding: 52px 0;
+  }
+
+  .landing-title {
+    font-size: 3rem;
+  }
+
+  .landing-primary-btn,
+  .landing-secondary-btn {
+    width: 100%;
+  }
+
+  .landing-trust-row {
+    gap: 10px;
+  }
+
+  .hero-insurance-card {
+    padding: 16px;
+  }
+
+  .hero-plan-option {
+    min-height: 88px;
+  }
+
+  .landing-feature-section {
+    padding: 60px 0;
+  }
+}
